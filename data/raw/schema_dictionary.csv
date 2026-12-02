@@ -1,0 +1,6 @@
+table_name,column_name,description
+users,user_id,Unique user identifier;
+events,event_id,Unique event identifier;
+events,user_id,References users.user_id
+chatbot_interactions,interaction_id,Unique interaction identifier; 
+chatbot_interactions,user_id,References users.user_id
