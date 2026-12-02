@@ -1,0 +1,2 @@
+event_id,user_id,event_name,event_timestamp,platform,session_id,quarantine_reason
+E00011,U9999,app_open,2027-01-10 14:45:00,Android,S0091,ORPHAN_USER_ID

@@ -1,0 +1,11 @@
+log_id,table_name,issue_type,affected_records,record_ids,action_taken,rationale
+CL-01,users,Exact duplicate primary key,1,U0015,Removed 1 exact duplicate row; retained first occurrence,"Prevents double-counting in registered user totals, state ranks, and join fan-out."
+CL-02,users,Missing state,1,U0008,Retained user and imputed state = 'Unknown' (flagged MISSING_STATE_IMPUTED),Preserves valid user U0008 and their 9 events without distorting state-level rankings.
+CL-03,users,Missing acquisition_channel,1,U0020,Retained user and imputed acquisition_channel = 'Unknown' (flagged MISSING_CHANNEL_IMPUTED),Preserves valid user U0020 and their 19 events while isolating unattributed traffic.
+CL-04,events,Exact duplicate primary key,1,E00006,Removed 1 exact duplicate row; retained first occurrence,Prevents inflating U0001 event counts and monthly activity.
+CL-05,events,Orphan foreign key (user_id not in users),1,E00011,Moved to quarantine_events (reason: ORPHAN_USER_ID); excluded from cleaned_events,U9999 does not exist in users; preserves strict referential integrity without silent deletion.
+CL-06,events,Unrecognized event_name ('unknown_event'),1,E00021,Retained and flagged INVALID_EVENT_NAME,Keeps telemetry traceable for engineering; excluded from valid funnel steps where appropriate.
+CL-07,events,Missing event_timestamp,1,E00031,Retained with event_timestamp = NULL and flagged MISSING_TIMESTAMP,Valid user/event count for totals; monthly queries filter event_timestamp IS NOT NULL.
+CL-08,chatbot_interactions,Exact duplicate primary key,1,C00041,Removed 1 exact duplicate row; retained first occurrence,Prevents double-counting U0092 Menstrual health interaction.
+CL-09,chatbot_interactions,Missing topic,1,C00013,Retained interaction and imputed topic = 'Unknown' (flagged MISSING_TOPIC_IMPUTED),Preserves valid Answered interaction for U0120 while tracking taxonomy gaps.
+CL-10,chatbot_interactions,Invalid negative message_count (-1),1,C00026,"Retained interaction, set message_count = NULL (flagged INVALID_MESSAGE_COUNT_NULLIFIED)",Prevents -1 from corrupting average message depth while keeping topic/status counts intact.
