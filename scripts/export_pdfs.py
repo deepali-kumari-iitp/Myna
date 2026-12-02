@@ -44,29 +44,30 @@ INSIGHT_HTML = """<!DOCTYPE html>
   <h2>Three Key Findings</h2>
   <ol>
     <li><strong>Critical Chatbot Telemetry Gap (24.2 pp undercount):</strong> <strong>119 of 120 users (99.17%)</strong> have logged conversations in <code>chatbot_interactions</code>, yet only <strong>90 of 120 (75.0%)</strong> fired a <code>chatbot_start</code> event in <code>events</code>. Relying on <code>chatbot_start</code> understates adoption by 29 users.</li>
-    <li><strong>Menstrual Health &amp; Nutrition Drive Unresolved Volume:</strong> Overall, 335/450 (74.4%) chats are <code>Answered</code>, 60 (13.3%) <code>Escalated</code>, and 55 (12.2%) <code>Unanswered</code>. <strong>Menstrual health</strong> is the highest-volume topic (85 chats) and has the highest unresolved rate (<strong>31.8%</strong>: 15 Escalated, 12 Unanswered), followed by <strong>Nutrition</strong> (<strong>28.6%</strong>: 10 Escalated, 8 Unanswered of 63).</li>
-    <li><strong>Community &amp; Partner Channels Out-Retain Referrals:</strong> Of 81 users active in their signup month, 75 (92.6%) returned in Month+1. However, <strong>Referral</strong> (32 users) has the lowest Month+1 retention (<strong>81.8%</strong>, 18/22) and accounts for <strong>4 of the 6</strong> Month+1 drop-offs (<code>U0038, U0039, U0075, U0089</code>), vs <strong>100.0% (17/17)</strong> for <strong>Community outreach</strong> and <strong>95.7% (22/23)</strong> for <strong>Partner organisation</strong>.</li>
+    <li><strong>Menstrual Health &amp; Nutrition Lead Unresolved Volume:</strong> Overall, 335/450 (74.4%) chats are <code>Answered</code>, 60 (13.3%) <code>Escalated</code>, and 55 (12.2%) <code>Unanswered</code>. <strong>Menstrual health</strong> is #1 in volume (85 chats) with a <strong>31.8%</strong> unresolved rate (15 Escalated, 12 Unanswered), followed by <strong>Nutrition</strong> (<strong>28.6%</strong>: 10 Escalated, 8 Unanswered of 63). <em>(Directional; n=63–85 per topic.)</em></li>
+    <li><strong>Community &amp; Partner Channels Show Higher Directional Retention:</strong> Of 81 M0-active users, 75 (92.6%) returned in Month+1. <strong>Referral</strong> had <strong>81.8%</strong> retention (18/22; 4 of 6 drop-offs: <code>U0038, U0039, U0075, U0089</code>), vs <strong>100.0% (17/17)</strong> for <strong>Community outreach</strong> and <strong>95.7% (22/23)</strong> for <strong>Partner organisation</strong>. <em>(Directional only: n=17–23 per channel, ~4-user difference.)</em></li>
   </ol>
 
   <h2>Two Practical Recommendations</h2>
   <ul>
-    <li><strong>Product — Server-Side <code>chatbot_start</code> Instrumentation:</strong> Emit a unified <code>chatbot_start</code> event whenever a new <code>interaction_id</code> is created across Web, Android, and WhatsApp to eliminate the 24.2 pp tracking gap.</li>
-    <li><strong>Programme — Expand Menstrual Health &amp; Nutrition KB + Escalation SLAs:</strong> Audit the 27 unresolved Menstrual health and 18 unresolved Nutrition queries to add vernacular FAQ flows and clearer counsellor routing, targeting &lt;15% unresolved rate.</li>
+    <li><strong>Product — Server-Side <code>chatbot_start</code> Instrumentation:</strong> Emit a unified <code>chatbot_start</code> event whenever a new <code>interaction_id</code> is created across Web, Android, and WhatsApp to close the 24.2 pp tracking gap.</li>
+    <li><strong>Programme — Audit Unresolved Menstrual Health &amp; Nutrition Queries:</strong> Review the 27 unresolved Menstrual health and 18 unresolved Nutrition queries to expand vernacular FAQ flows and tighten counsellor escalation routing.</li>
   </ul>
 
-  <h2>Dataset Limitation &amp; Next Data Request</h2>
+  <h2>Dataset Limitation, Future-Date Sensitivity &amp; Next Request</h2>
   <div class="box">
-    <strong>Limitation:</strong> Small synthetic sample (120 users), future-dated timestamps (2026-08 to 2027-01), and no post-escalation resolution outcomes or raw query language tags.<br/>
-    <strong>Next Request:</strong> Human counsellor resolution timestamps/outcomes for <code>Escalated</code> chats and query language metadata before reallocating outreach budgets.
+    <strong>Limitation &amp; Sensitivity:</strong> Small sample (120 users), no post-escalation resolution outcomes, and future-dated records past 2026-12-02 (221 events, 72 chats). As of 2026-12-02, Dec MAU drops 52 &rarr; 10 and Jan MAU 13 &rarr; 0, while Aug–Oct M+1 retention is unaffected.<br/>
+    <strong>Next Request:</strong> Counsellor resolution timestamps/outcomes for <code>Escalated</code> chats and query language metadata before reallocating outreach budgets.
   </div>
 
   <div class="divider"></div>
   <h1>Learning Agility Note (Task F)</h1>
   <ul>
-    <li><strong>Feature Explored:</strong> SQLite window functions (<code>DENSE_RANK()</code>, <code>SUM() OVER ()</code>), calendar-month cohort self-joins (<code>date(signup_date, 'start of month', '+1 month')</code>), and a quarantine-table cleaning pattern.</li>
-    <li><strong>What I Learned:</strong> Joining two 1:N child tables (<code>events</code> and <code>chatbot_interactions</code>) directly onto <code>users</code> causes Cartesian row multiplication; pre-aggregating each table in separate CTEs keeps user-level metrics exact. Using SQLite's official date/window docs also clarified why <code>NULL</code> timestamps (<code>E00031</code>) must be excluded from monthly cohort joins.</li>
-    <li><strong>Next Step:</strong> Replace calendar-month retention with rolling 7-day / 30-day cohorts on larger production logs and automate schema assertions in CI.</li>
+    <li><strong>What I Explored:</strong> Pre-aggregating two 1:N child tables in separate SQLite CTEs before joining to <code>users</code> (Q5), plus <code>DENSE_RANK()</code> window functions (Q6) and calendar-month cohort logic (Q7).</li>
+    <li><strong>What I Learned:</strong> Joining <code>events</code> and <code>chatbot_interactions</code> directly on <code>user_id</code> causes row multiplication (fan-out); pre-aggregating each table in CTEs keeps user totals exact. Official SQLite date/window docs also clarified why <code>NULL</code> timestamps (<code>E00031</code>) must be filtered before monthly cohort joins.</li>
+    <li><strong>Next Step:</strong> Test rolling 30-day retention windows on larger production logs to avoid end-of-month boundary bias.</li>
   </ul>
+  <div style="margin-top:8px;font-size:9.5px;color:#5e6675;"><em>AI Disclosure: AI coding assistance was used to structure Python/SQLite scripts and proofread docs; all SQL queries, schema checks, and numbers were executed and verified locally by the author.</em></div>
 </body>
 </html>
 """

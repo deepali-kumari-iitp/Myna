@@ -26,8 +26,9 @@ ORDER BY unique_users DESC, state ASC;
 
 -- ----------------------------------------------------------------------------
 -- Q2. Total events by event_name and platform.
--- Demonstrates: GROUP BY aggregation on cleaned events (excludes orphan U9999)
--- Note: E00021 ('unknown_event') is retained and flagged in cleaning_log.
+-- Demonstrates: GROUP BY aggregation on cleaned, valid-taxonomy events
+-- Note: Excludes orphan U9999 (quarantined) and flags/excludes E00021
+-- ('unknown_event', quality_flag = 'INVALID_EVENT_NAME') from product event mix.
 -- ----------------------------------------------------------------------------
 SELECT
     event_name,
@@ -35,6 +36,7 @@ SELECT
     COUNT(*) AS total_events,
     COUNT(DISTINCT user_id) AS unique_users
 FROM events
+WHERE quality_flag NOT LIKE '%INVALID_EVENT_NAME%'
 GROUP BY event_name, platform
 ORDER BY total_events DESC, event_name ASC, platform ASC;
 
@@ -70,15 +72,22 @@ CROSS JOIN log_starters l;
 
 -- ----------------------------------------------------------------------------
 -- Q4. Monthly active users (unique users with at least one event in each month).
--- Demonstrates: Date truncation (strftime), NULL timestamp filtering, GROUP BY
--- Note: Excludes 1 event (E00031) with NULL event_timestamp.
+-- Demonstrates: Date truncation (strftime), NULL & quality filtering, GROUP BY
+-- Note: Excludes E00031 (NULL timestamp) and E00021 ('unknown_event').
+-- Includes an explicit flag for post-cutoff (> 2026-12-02) future-dated months.
 -- ----------------------------------------------------------------------------
 SELECT
     strftime('%Y-%m', event_timestamp) AS calendar_month,
     COUNT(DISTINCT user_id) AS monthly_active_users,
-    COUNT(*) AS total_events
+    COUNT(*) AS total_events,
+    CASE
+        WHEN strftime('%Y-%m', event_timestamp) > '2026-12' THEN 'FUTURE_DATED'
+        WHEN strftime('%Y-%m', event_timestamp) = '2026-12' THEN 'PARTIAL_FUTURE_AFTER_DEC_02'
+        ELSE 'AS_OF_DEC_02'
+    END AS timeline_status
 FROM events
 WHERE event_timestamp IS NOT NULL
+  AND quality_flag NOT LIKE '%INVALID_EVENT_NAME%'
 GROUP BY strftime('%Y-%m', event_timestamp)
 ORDER BY calendar_month ASC;
 
@@ -169,6 +178,7 @@ WITH user_months AS (
         strftime('%Y-%m', event_timestamp) AS activity_month
     FROM events
     WHERE event_timestamp IS NOT NULL
+      AND quality_flag NOT LIKE '%INVALID_EVENT_NAME%'
 ),
 cohort_base AS (
     SELECT

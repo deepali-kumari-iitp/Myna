@@ -123,9 +123,21 @@ Full 10-row audit log and production data-quality rules: [`docs/DATA_GOVERNANCE.
 All 7 queries in [`sql/myna_bolo_analysis.sql`](sql/myna_bolo_analysis.sql) are written in **SQLite 3** using CTEs, pre-aggregated `LEFT JOIN`s, `strftime` cohort bucketing, and window functions (`DENSE_RANK()`, `SUM() OVER ()`):
 
 - **Q1 & Q6 (Users by State + Window Rank):** `Maharashtra` (`56`, `46.67%`, Rank 1), `Andhra Pradesh` (`30`, `25.0%`, Rank 2), `Karnataka` (`22`, `18.33%`, Rank 3), `Haryana` (`11`, `9.17%`, Rank 4), `Unknown` (`1`, `0.83%`, Rank 5).
+- **Q2 (Valid Events by Name & Platform):** Filters out `INVALID_EVENT_NAME` (`E00021` `unknown_event`), leaving `1,378` valid-taxonomy events across 18 `(event_name, platform)` pairs.
 - **Q3 (Chatbot Adoption):** `90 / 120` (`75.0%`) via `chatbot_start` event vs `119 / 120` (`99.17%`) via `chatbot_interactions`.
-- **Q4 (MAU):** `2026-08` (`33`), `2026-09` (`69`), `2026-10` (`102`), `2026-11` (`87`), `2026-12` (`52`), `2027-01` (`16`).
+- **Q4 (MAU):** `2026-08` (`33`), `2026-09` (`69`), `2026-10` (`102`), `2026-11` (`87`), `2026-12` (`52`), `2027-01` (`13`).
 - **Q7 (Month+1 Churn from Signup Month):** `6` users active in signup month with `0` events in the following calendar month (`U0038`, `U0039`, `U0075`, `U0087`, `U0089`, `U0111`).
+
+### Future-Date Sensitivity (`As-of 2026-12-02`)
+Because the synthetic dataset contains timestamps through `2027-01-20` (`221` events and `72` chats after `2026-12-02`), metrics are shown under both scopes:
+
+| Metric | Full Synthetic Timeline (`Aug 2026–Jan 2027`) | As-of Cutoff (`<= 2026-12-02`) |
+|---|---:|---:|
+| Valid-Taxonomy Events (`E00021` excluded) | `1,378` | `1,157` |
+| Chatbot Interactions | `450` | `378` |
+| Dec 2026 MAU | `52` | `10` |
+| Jan 2027 MAU | `13` | `0` |
+| Aug–Oct Signup Month+1 Retention (`Sep–Nov`) | `92.6%` (`75/81`) | `92.6%` (`75/81`) *(unaffected)* |
 
 ---
 
@@ -172,10 +184,11 @@ python scripts/export_pdfs.py
 python tests/test_audit.py
 ```
 
-## Assumptions
-- **Future-dated synthetic timestamps (`2026-08` to `2027-01`):** Treated as a self-consistent internal timeline for MAU and cohort retention, and documented as a dataset limitation.
-- **Timestamp-null event (`E00031`):** Retained in total event counts (`1,379`) and excluded from calendar-month aggregations (`Q4`, `Q7`) via `WHERE event_timestamp IS NOT NULL`.
+## Assumptions & AI Disclosure
+- **Future-dated synthetic timestamps (`2026-08` to `2027-01`):** Treated as a self-consistent internal timeline for full-window MAU/retention, paired with an explicit `<= 2026-12-02` sensitivity cut above.
+- **Flagged anomalies (`E00021`, `E00031`):** `E00021` (`unknown_event`) is flagged `INVALID_EVENT_NAME` and excluded from `Q2`, `Q4`, and `Q7`; `E00031` (NULL timestamp) is retained in total counts and excluded from monthly bucketing (`Q4`, `Q7`).
 - **Single-user missing dimensions (`U0008`, `U0020`, `C00013`):** Retained with explicit `'Unknown'` labels rather than silently deleting valid activity.
+- **AI Tool Disclosure (Section 6):** AI coding assistance was used to structure the Python ETL/PDF scripts, draft initial documentation, and review edge cases. Every SQL query, schema constraint, and metric in this repository was executed and verified locally against `data/myna_bolo.db` by the author.
 
 ---
 

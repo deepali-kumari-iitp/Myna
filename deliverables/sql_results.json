@@ -35,7 +35,7 @@
     ]
   },
   "Q2": {
-    "row_count": 19,
+    "row_count": 18,
     "rows": [
       {
         "event_name": "content_view",
@@ -144,12 +144,6 @@
         "platform": "Android",
         "total_events": 37,
         "unique_users": 22
-      },
-      {
-        "event_name": "unknown_event",
-        "platform": "Android",
-        "total_events": 1,
-        "unique_users": 1
       }
     ]
   },
@@ -171,32 +165,38 @@
       {
         "calendar_month": "2026-08",
         "monthly_active_users": 33,
-        "total_events": 94
+        "total_events": 94,
+        "timeline_status": "AS_OF_DEC_02"
       },
       {
         "calendar_month": "2026-09",
         "monthly_active_users": 69,
-        "total_events": 263
+        "total_events": 262,
+        "timeline_status": "AS_OF_DEC_02"
       },
       {
         "calendar_month": "2026-10",
         "monthly_active_users": 102,
-        "total_events": 448
+        "total_events": 448,
+        "timeline_status": "AS_OF_DEC_02"
       },
       {
         "calendar_month": "2026-11",
         "monthly_active_users": 87,
-        "total_events": 340
+        "total_events": 340,
+        "timeline_status": "AS_OF_DEC_02"
       },
       {
         "calendar_month": "2026-12",
         "monthly_active_users": 52,
-        "total_events": 203
+        "total_events": 203,
+        "timeline_status": "PARTIAL_FUTURE_AFTER_DEC_02"
       },
       {
         "calendar_month": "2027-01",
         "monthly_active_users": 13,
-        "total_events": 30
+        "total_events": 30,
+        "timeline_status": "FUTURE_DATED"
       }
     ]
   },
@@ -1605,5 +1605,16 @@
     "chatbot_logged": 119,
     "chatbot_answered": 116,
     "return_visit_event": 73
+  },
+  "sensitivity": {
+    "as_of_cutoff": "2026-12-02 23:59:59",
+    "events_all": 1378,
+    "events_as_of_dec02": 1157,
+    "chats_all": 450,
+    "chats_as_of_dec02": 378,
+    "dec_mau_all": 52,
+    "dec_mau_as_of_dec02": 10,
+    "jan_mau_all": 13,
+    "jan_mau_as_of_dec02": 0
   }
 }

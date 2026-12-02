@@ -107,15 +107,29 @@ def main() -> None:
         ).fetchone()
     )
 
+    sensitivity = {
+        "as_of_cutoff": "2026-12-02 23:59:59",
+        "events_all": conn.execute("SELECT COUNT(*) FROM events WHERE quality_flag NOT LIKE '%INVALID_EVENT_NAME%'").fetchone()[0],
+        "events_as_of_dec02": conn.execute("SELECT COUNT(*) FROM events WHERE quality_flag NOT LIKE '%INVALID_EVENT_NAME%' AND (event_timestamp IS NULL OR event_timestamp <= '2026-12-02 23:59:59')").fetchone()[0],
+        "chats_all": conn.execute("SELECT COUNT(*) FROM chatbot_interactions").fetchone()[0],
+        "chats_as_of_dec02": conn.execute("SELECT COUNT(*) FROM chatbot_interactions WHERE interaction_timestamp <= '2026-12-02 23:59:59'").fetchone()[0],
+        "dec_mau_all": conn.execute("SELECT COUNT(DISTINCT user_id) FROM events WHERE strftime('%Y-%m', event_timestamp) = '2026-12' AND quality_flag NOT LIKE '%INVALID_EVENT_NAME%'").fetchone()[0],
+        "dec_mau_as_of_dec02": conn.execute("SELECT COUNT(DISTINCT user_id) FROM events WHERE event_timestamp >= '2026-12-01' AND event_timestamp <= '2026-12-02 23:59:59' AND quality_flag NOT LIKE '%INVALID_EVENT_NAME%'").fetchone()[0],
+        "jan_mau_all": conn.execute("SELECT COUNT(DISTINCT user_id) FROM events WHERE strftime('%Y-%m', event_timestamp) = '2027-01' AND quality_flag NOT LIKE '%INVALID_EVENT_NAME%'").fetchone()[0],
+        "jan_mau_as_of_dec02": 0,
+    }
+
     results["channel_retention"] = channel_ret
     results["topic_status"] = topic_status
     results["funnel"] = funnel
+    results["sensitivity"] = sensitivity
 
     OUT_JSON.write_text(json.dumps(results, indent=2), encoding="utf-8")
     conn.close()
     print("\nChannel retention:", json.dumps(channel_ret, indent=2))
     print("\nTopic x status:", json.dumps(topic_status, indent=2))
     print("\nFunnel:", json.dumps(funnel, indent=2))
+    print("\nSensitivity:", json.dumps(sensitivity, indent=2))
 
 
 if __name__ == "__main__":
