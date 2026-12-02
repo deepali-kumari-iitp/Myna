@@ -1,0 +1,1609 @@
+{
+  "Q1": {
+    "row_count": 5,
+    "rows": [
+      {
+        "state": "Maharashtra",
+        "unique_users": 56,
+        "overall_unique_users": 120,
+        "pct_of_users": 46.67
+      },
+      {
+        "state": "Andhra Pradesh",
+        "unique_users": 30,
+        "overall_unique_users": 120,
+        "pct_of_users": 25.0
+      },
+      {
+        "state": "Karnataka",
+        "unique_users": 22,
+        "overall_unique_users": 120,
+        "pct_of_users": 18.33
+      },
+      {
+        "state": "Haryana",
+        "unique_users": 11,
+        "overall_unique_users": 120,
+        "pct_of_users": 9.17
+      },
+      {
+        "state": "Unknown",
+        "unique_users": 1,
+        "overall_unique_users": 120,
+        "pct_of_users": 0.83
+      }
+    ]
+  },
+  "Q2": {
+    "row_count": 19,
+    "rows": [
+      {
+        "event_name": "content_view",
+        "platform": "Web",
+        "total_events": 132,
+        "unique_users": 38
+      },
+      {
+        "event_name": "app_open",
+        "platform": "Android",
+        "total_events": 118,
+        "unique_users": 36
+      },
+      {
+        "event_name": "app_open",
+        "platform": "Web",
+        "total_events": 117,
+        "unique_users": 38
+      },
+      {
+        "event_name": "chatbot_message_sent",
+        "platform": "Web",
+        "total_events": 115,
+        "unique_users": 37
+      },
+      {
+        "event_name": "content_view",
+        "platform": "Android",
+        "total_events": 95,
+        "unique_users": 34
+      },
+      {
+        "event_name": "chatbot_message_sent",
+        "platform": "Android",
+        "total_events": 87,
+        "unique_users": 36
+      },
+      {
+        "event_name": "chatbot_message_sent",
+        "platform": "WhatsApp",
+        "total_events": 79,
+        "unique_users": 27
+      },
+      {
+        "event_name": "app_open",
+        "platform": "WhatsApp",
+        "total_events": 76,
+        "unique_users": 27
+      },
+      {
+        "event_name": "chatbot_start",
+        "platform": "Web",
+        "total_events": 76,
+        "unique_users": 34
+      },
+      {
+        "event_name": "chatbot_start",
+        "platform": "Android",
+        "total_events": 73,
+        "unique_users": 32
+      },
+      {
+        "event_name": "content_view",
+        "platform": "WhatsApp",
+        "total_events": 72,
+        "unique_users": 26
+      },
+      {
+        "event_name": "service_info_view",
+        "platform": "Web",
+        "total_events": 60,
+        "unique_users": 34
+      },
+      {
+        "event_name": "service_info_view",
+        "platform": "WhatsApp",
+        "total_events": 56,
+        "unique_users": 28
+      },
+      {
+        "event_name": "chatbot_start",
+        "platform": "WhatsApp",
+        "total_events": 49,
+        "unique_users": 24
+      },
+      {
+        "event_name": "return_visit",
+        "platform": "Web",
+        "total_events": 48,
+        "unique_users": 31
+      },
+      {
+        "event_name": "service_info_view",
+        "platform": "Android",
+        "total_events": 47,
+        "unique_users": 28
+      },
+      {
+        "event_name": "return_visit",
+        "platform": "WhatsApp",
+        "total_events": 41,
+        "unique_users": 20
+      },
+      {
+        "event_name": "return_visit",
+        "platform": "Android",
+        "total_events": 37,
+        "unique_users": 22
+      },
+      {
+        "event_name": "unknown_event",
+        "platform": "Android",
+        "total_events": 1,
+        "unique_users": 1
+      }
+    ]
+  },
+  "Q3": {
+    "row_count": 1,
+    "rows": [
+      {
+        "total_registered_users": 120,
+        "users_via_chatbot_start_event": 90,
+        "pct_via_chatbot_start_event": 75.0,
+        "users_via_interaction_logs": 119,
+        "pct_via_interaction_logs": 99.17
+      }
+    ]
+  },
+  "Q4": {
+    "row_count": 6,
+    "rows": [
+      {
+        "calendar_month": "2026-08",
+        "monthly_active_users": 33,
+        "total_events": 94
+      },
+      {
+        "calendar_month": "2026-09",
+        "monthly_active_users": 69,
+        "total_events": 263
+      },
+      {
+        "calendar_month": "2026-10",
+        "monthly_active_users": 102,
+        "total_events": 448
+      },
+      {
+        "calendar_month": "2026-11",
+        "monthly_active_users": 87,
+        "total_events": 340
+      },
+      {
+        "calendar_month": "2026-12",
+        "monthly_active_users": 52,
+        "total_events": 203
+      },
+      {
+        "calendar_month": "2027-01",
+        "monthly_active_users": 13,
+        "total_events": 30
+      }
+    ]
+  },
+  "Q5": {
+    "row_count": 120,
+    "rows": [
+      {
+        "user_id": "U0001",
+        "signup_date": "2026-10-21",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 16,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2027-01-14 03:36:00"
+      },
+      {
+        "user_id": "U0002",
+        "signup_date": "2026-08-18",
+        "state": "Karnataka",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 10,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-10-28 00:33:00"
+      },
+      {
+        "user_id": "U0003",
+        "signup_date": "2026-08-04",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 7,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-10-25 19:00:00"
+      },
+      {
+        "user_id": "U0004",
+        "signup_date": "2026-08-26",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 3,
+        "total_chatbot_interactions": 8,
+        "most_recent_activity_date": "2026-10-27 02:36:00"
+      },
+      {
+        "user_id": "U0005",
+        "signup_date": "2026-10-15",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 4,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-30 19:14:00"
+      },
+      {
+        "user_id": "U0006",
+        "signup_date": "2026-09-24",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 5,
+        "total_chatbot_interactions": 7,
+        "most_recent_activity_date": "2026-12-16 19:00:00"
+      },
+      {
+        "user_id": "U0007",
+        "signup_date": "2026-08-14",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 22,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-07 03:54:00"
+      },
+      {
+        "user_id": "U0008",
+        "signup_date": "2026-10-17",
+        "state": "Unknown",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 9,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2027-01-03 10:00:00"
+      },
+      {
+        "user_id": "U0009",
+        "signup_date": "2026-08-16",
+        "state": "Haryana",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 20,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-11-08 15:55:00"
+      },
+      {
+        "user_id": "U0010",
+        "signup_date": "2026-09-07",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 21,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-11-30 21:53:00"
+      },
+      {
+        "user_id": "U0011",
+        "signup_date": "2026-08-09",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 2,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-10-16 19:00:00"
+      },
+      {
+        "user_id": "U0012",
+        "signup_date": "2026-08-30",
+        "state": "Karnataka",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 5,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-10-28 22:19:00"
+      },
+      {
+        "user_id": "U0013",
+        "signup_date": "2026-10-21",
+        "state": "Karnataka",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 14,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2027-01-05 00:03:00"
+      },
+      {
+        "user_id": "U0014",
+        "signup_date": "2026-08-27",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 2,
+        "total_chatbot_interactions": 0,
+        "most_recent_activity_date": "2026-11-10 10:01:00"
+      },
+      {
+        "user_id": "U0015",
+        "signup_date": "2026-09-01",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 6,
+        "total_chatbot_interactions": 6,
+        "most_recent_activity_date": "2026-11-24 16:19:00"
+      },
+      {
+        "user_id": "U0016",
+        "signup_date": "2026-10-28",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 4,
+        "total_chatbot_interactions": 14,
+        "most_recent_activity_date": "2027-01-20 17:00:00"
+      },
+      {
+        "user_id": "U0017",
+        "signup_date": "2026-08-05",
+        "state": "Karnataka",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 22,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-10-29 13:55:00"
+      },
+      {
+        "user_id": "U0018",
+        "signup_date": "2026-08-28",
+        "state": "Haryana",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 21,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-21 11:04:00"
+      },
+      {
+        "user_id": "U0019",
+        "signup_date": "2026-10-03",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 22,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-24 20:39:00"
+      },
+      {
+        "user_id": "U0020",
+        "signup_date": "2026-08-18",
+        "state": "Maharashtra",
+        "acquisition_channel": "Unknown",
+        "platform": "Web",
+        "total_events": 19,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-11-11 22:53:00"
+      },
+      {
+        "user_id": "U0021",
+        "signup_date": "2026-09-21",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 10,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-04 01:00:00"
+      },
+      {
+        "user_id": "U0022",
+        "signup_date": "2026-08-07",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 15,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-28 05:53:00"
+      },
+      {
+        "user_id": "U0023",
+        "signup_date": "2026-09-24",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 14,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-17 09:19:00"
+      },
+      {
+        "user_id": "U0024",
+        "signup_date": "2026-09-29",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 16,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-12-23 11:00:00"
+      },
+      {
+        "user_id": "U0025",
+        "signup_date": "2026-10-08",
+        "state": "Karnataka",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 16,
+        "total_chatbot_interactions": 8,
+        "most_recent_activity_date": "2026-12-30 06:49:00"
+      },
+      {
+        "user_id": "U0026",
+        "signup_date": "2026-09-25",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 22,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-12-17 21:30:00"
+      },
+      {
+        "user_id": "U0027",
+        "signup_date": "2026-08-23",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 19,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-11 00:38:00"
+      },
+      {
+        "user_id": "U0028",
+        "signup_date": "2026-10-04",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 13,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-25 22:16:00"
+      },
+      {
+        "user_id": "U0029",
+        "signup_date": "2026-10-09",
+        "state": "Haryana",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 6,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-08 15:41:00"
+      },
+      {
+        "user_id": "U0030",
+        "signup_date": "2026-08-03",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 11,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-23 12:52:00"
+      },
+      {
+        "user_id": "U0031",
+        "signup_date": "2026-08-08",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 11,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-10-23 03:00:00"
+      },
+      {
+        "user_id": "U0032",
+        "signup_date": "2026-10-02",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 7,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-24 04:00:00"
+      },
+      {
+        "user_id": "U0033",
+        "signup_date": "2026-09-30",
+        "state": "Haryana",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 4,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-15 07:00:00"
+      },
+      {
+        "user_id": "U0034",
+        "signup_date": "2026-10-17",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 19,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2027-01-05 21:27:00"
+      },
+      {
+        "user_id": "U0035",
+        "signup_date": "2026-09-09",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 9,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-11-29 17:00:00"
+      },
+      {
+        "user_id": "U0036",
+        "signup_date": "2026-09-27",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 17,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-12-18 01:33:00"
+      },
+      {
+        "user_id": "U0037",
+        "signup_date": "2026-08-03",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 21,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-26 15:01:00"
+      },
+      {
+        "user_id": "U0038",
+        "signup_date": "2026-08-10",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 5,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-27 19:25:00"
+      },
+      {
+        "user_id": "U0039",
+        "signup_date": "2026-08-05",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 4,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-10-25 04:47:00"
+      },
+      {
+        "user_id": "U0040",
+        "signup_date": "2026-10-25",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 13,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2027-01-09 10:55:00"
+      },
+      {
+        "user_id": "U0041",
+        "signup_date": "2026-09-30",
+        "state": "Karnataka",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 22,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-21 12:48:00"
+      },
+      {
+        "user_id": "U0042",
+        "signup_date": "2026-10-24",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 5,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-19 23:44:00"
+      },
+      {
+        "user_id": "U0043",
+        "signup_date": "2026-08-07",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 9,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-10-21 13:24:00"
+      },
+      {
+        "user_id": "U0044",
+        "signup_date": "2026-09-13",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 12,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-05 21:00:00"
+      },
+      {
+        "user_id": "U0045",
+        "signup_date": "2026-08-25",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 7,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-11-13 06:00:00"
+      },
+      {
+        "user_id": "U0046",
+        "signup_date": "2026-09-05",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 11,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-22 04:50:00"
+      },
+      {
+        "user_id": "U0047",
+        "signup_date": "2026-08-13",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 14,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-14 10:57:00"
+      },
+      {
+        "user_id": "U0048",
+        "signup_date": "2026-08-22",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 13,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-15 20:10:00"
+      },
+      {
+        "user_id": "U0049",
+        "signup_date": "2026-08-08",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 5,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-31 20:00:00"
+      },
+      {
+        "user_id": "U0050",
+        "signup_date": "2026-09-28",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 14,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-21 06:00:00"
+      },
+      {
+        "user_id": "U0051",
+        "signup_date": "2026-09-07",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 4,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-11-01 03:29:00"
+      },
+      {
+        "user_id": "U0052",
+        "signup_date": "2026-09-10",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 10,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-28 13:00:00"
+      },
+      {
+        "user_id": "U0053",
+        "signup_date": "2026-10-05",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 12,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-23 07:29:00"
+      },
+      {
+        "user_id": "U0054",
+        "signup_date": "2026-08-09",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 15,
+        "total_chatbot_interactions": 7,
+        "most_recent_activity_date": "2026-10-25 23:00:00"
+      },
+      {
+        "user_id": "U0055",
+        "signup_date": "2026-10-12",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 7,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2027-01-02 01:00:00"
+      },
+      {
+        "user_id": "U0056",
+        "signup_date": "2026-10-24",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 12,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2027-01-14 16:15:00"
+      },
+      {
+        "user_id": "U0057",
+        "signup_date": "2026-10-25",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 10,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2027-01-05 18:09:00"
+      },
+      {
+        "user_id": "U0058",
+        "signup_date": "2026-08-17",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 18,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-10 20:46:00"
+      },
+      {
+        "user_id": "U0059",
+        "signup_date": "2026-08-10",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 13,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-10-29 08:00:00"
+      },
+      {
+        "user_id": "U0060",
+        "signup_date": "2026-08-28",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 5,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-16 21:00:00"
+      },
+      {
+        "user_id": "U0061",
+        "signup_date": "2026-09-01",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 14,
+        "total_chatbot_interactions": 7,
+        "most_recent_activity_date": "2026-11-22 17:24:00"
+      },
+      {
+        "user_id": "U0062",
+        "signup_date": "2026-09-08",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 21,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-30 15:36:00"
+      },
+      {
+        "user_id": "U0063",
+        "signup_date": "2026-08-14",
+        "state": "Haryana",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 8,
+        "total_chatbot_interactions": 6,
+        "most_recent_activity_date": "2026-10-28 21:00:00"
+      },
+      {
+        "user_id": "U0064",
+        "signup_date": "2026-08-14",
+        "state": "Karnataka",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 10,
+        "total_chatbot_interactions": 8,
+        "most_recent_activity_date": "2026-11-05 13:32:00"
+      },
+      {
+        "user_id": "U0065",
+        "signup_date": "2026-10-17",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 22,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2027-01-09 17:11:00"
+      },
+      {
+        "user_id": "U0066",
+        "signup_date": "2026-10-21",
+        "state": "Karnataka",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 4,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2027-01-12 11:00:00"
+      },
+      {
+        "user_id": "U0067",
+        "signup_date": "2026-08-12",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 9,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-11-05 18:00:00"
+      },
+      {
+        "user_id": "U0068",
+        "signup_date": "2026-09-12",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 14,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-02 08:49:00"
+      },
+      {
+        "user_id": "U0069",
+        "signup_date": "2026-09-26",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 5,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-22 21:00:00"
+      },
+      {
+        "user_id": "U0070",
+        "signup_date": "2026-08-10",
+        "state": "Haryana",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 7,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-10-04 06:00:00"
+      },
+      {
+        "user_id": "U0071",
+        "signup_date": "2026-10-14",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 20,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2027-01-05 21:29:00"
+      },
+      {
+        "user_id": "U0072",
+        "signup_date": "2026-09-09",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 3,
+        "total_chatbot_interactions": 6,
+        "most_recent_activity_date": "2026-12-02 20:00:00"
+      },
+      {
+        "user_id": "U0073",
+        "signup_date": "2026-10-27",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 2,
+        "total_chatbot_interactions": 7,
+        "most_recent_activity_date": "2027-01-19 18:00:00"
+      },
+      {
+        "user_id": "U0074",
+        "signup_date": "2026-09-22",
+        "state": "Haryana",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 3,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-11 22:00:00"
+      },
+      {
+        "user_id": "U0075",
+        "signup_date": "2026-08-23",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 8,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-15 18:32:00"
+      },
+      {
+        "user_id": "U0076",
+        "signup_date": "2026-09-12",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 9,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-06 22:26:00"
+      },
+      {
+        "user_id": "U0077",
+        "signup_date": "2026-08-21",
+        "state": "Karnataka",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 19,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-11-11 11:48:00"
+      },
+      {
+        "user_id": "U0078",
+        "signup_date": "2026-09-30",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 12,
+        "total_chatbot_interactions": 1,
+        "most_recent_activity_date": "2026-12-23 09:31:00"
+      },
+      {
+        "user_id": "U0079",
+        "signup_date": "2026-08-30",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 2,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-11-04 11:32:00"
+      },
+      {
+        "user_id": "U0080",
+        "signup_date": "2026-09-05",
+        "state": "Karnataka",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 12,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-29 20:49:00"
+      },
+      {
+        "user_id": "U0081",
+        "signup_date": "2026-10-05",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 18,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-26 11:00:00"
+      },
+      {
+        "user_id": "U0082",
+        "signup_date": "2026-09-03",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 11,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-16 18:25:00"
+      },
+      {
+        "user_id": "U0083",
+        "signup_date": "2026-10-16",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 17,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2027-01-08 04:47:00"
+      },
+      {
+        "user_id": "U0084",
+        "signup_date": "2026-10-05",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Android",
+        "total_events": 6,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-21 22:52:00"
+      },
+      {
+        "user_id": "U0085",
+        "signup_date": "2026-09-25",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 20,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-18 16:16:00"
+      },
+      {
+        "user_id": "U0086",
+        "signup_date": "2026-08-09",
+        "state": "Haryana",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 15,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-10-22 08:16:00"
+      },
+      {
+        "user_id": "U0087",
+        "signup_date": "2026-08-16",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 4,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-11-02 20:33:00"
+      },
+      {
+        "user_id": "U0088",
+        "signup_date": "2026-09-22",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 8,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-15 16:18:00"
+      },
+      {
+        "user_id": "U0089",
+        "signup_date": "2026-09-23",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 9,
+        "total_chatbot_interactions": 10,
+        "most_recent_activity_date": "2026-12-17 07:00:00"
+      },
+      {
+        "user_id": "U0090",
+        "signup_date": "2026-10-12",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "WhatsApp",
+        "total_events": 12,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-30 11:09:00"
+      },
+      {
+        "user_id": "U0091",
+        "signup_date": "2026-08-27",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 10,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-18 18:00:00"
+      },
+      {
+        "user_id": "U0092",
+        "signup_date": "2026-09-26",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 6,
+        "total_chatbot_interactions": 7,
+        "most_recent_activity_date": "2026-12-15 16:34:00"
+      },
+      {
+        "user_id": "U0093",
+        "signup_date": "2026-08-11",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 3,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-10-13 08:00:00"
+      },
+      {
+        "user_id": "U0094",
+        "signup_date": "2026-10-26",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 10,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2027-01-17 09:45:00"
+      },
+      {
+        "user_id": "U0095",
+        "signup_date": "2026-08-06",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 13,
+        "total_chatbot_interactions": 6,
+        "most_recent_activity_date": "2026-10-26 18:27:00"
+      },
+      {
+        "user_id": "U0096",
+        "signup_date": "2026-09-23",
+        "state": "Karnataka",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 19,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-12 07:33:00"
+      },
+      {
+        "user_id": "U0097",
+        "signup_date": "2026-09-21",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "WhatsApp",
+        "total_events": 12,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-12-15 14:00:00"
+      },
+      {
+        "user_id": "U0098",
+        "signup_date": "2026-08-29",
+        "state": "Maharashtra",
+        "acquisition_channel": "Community outreach",
+        "platform": "Web",
+        "total_events": 20,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-18 16:24:00"
+      },
+      {
+        "user_id": "U0099",
+        "signup_date": "2026-09-01",
+        "state": "Haryana",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 17,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-11-25 13:56:00"
+      },
+      {
+        "user_id": "U0100",
+        "signup_date": "2026-09-29",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 22,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-14 19:00:00"
+      },
+      {
+        "user_id": "U0101",
+        "signup_date": "2026-10-04",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 11,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-16 23:03:00"
+      },
+      {
+        "user_id": "U0102",
+        "signup_date": "2026-09-30",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 9,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-21 04:00:00"
+      },
+      {
+        "user_id": "U0103",
+        "signup_date": "2026-10-02",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 10,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-13 23:00:00"
+      },
+      {
+        "user_id": "U0104",
+        "signup_date": "2026-09-06",
+        "state": "Maharashtra",
+        "acquisition_channel": "Social media",
+        "platform": "Web",
+        "total_events": 22,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-11-29 04:05:00"
+      },
+      {
+        "user_id": "U0105",
+        "signup_date": "2026-08-11",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 8,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-28 15:44:00"
+      },
+      {
+        "user_id": "U0106",
+        "signup_date": "2026-08-20",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 3,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-10-30 01:00:00"
+      },
+      {
+        "user_id": "U0107",
+        "signup_date": "2026-09-12",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 22,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-05 04:10:00"
+      },
+      {
+        "user_id": "U0108",
+        "signup_date": "2026-09-23",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 11,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-12-17 04:00:00"
+      },
+      {
+        "user_id": "U0109",
+        "signup_date": "2026-08-01",
+        "state": "Haryana",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 22,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-10-21 06:44:00"
+      },
+      {
+        "user_id": "U0110",
+        "signup_date": "2026-10-08",
+        "state": "Karnataka",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 3,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-12-14 09:49:00"
+      },
+      {
+        "user_id": "U0111",
+        "signup_date": "2026-09-04",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 5,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-11-19 02:21:00"
+      },
+      {
+        "user_id": "U0112",
+        "signup_date": "2026-10-25",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp",
+        "total_events": 2,
+        "total_chatbot_interactions": 7,
+        "most_recent_activity_date": "2027-01-17 23:00:00"
+      },
+      {
+        "user_id": "U0113",
+        "signup_date": "2026-08-17",
+        "state": "Haryana",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Web",
+        "total_events": 16,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-11-10 17:05:00"
+      },
+      {
+        "user_id": "U0114",
+        "signup_date": "2026-10-12",
+        "state": "Andhra Pradesh",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 16,
+        "total_chatbot_interactions": 6,
+        "most_recent_activity_date": "2027-01-04 21:04:00"
+      },
+      {
+        "user_id": "U0115",
+        "signup_date": "2026-09-29",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 16,
+        "total_chatbot_interactions": 3,
+        "most_recent_activity_date": "2026-12-10 21:19:00"
+      },
+      {
+        "user_id": "U0116",
+        "signup_date": "2026-08-28",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp",
+        "total_events": 7,
+        "total_chatbot_interactions": 6,
+        "most_recent_activity_date": "2026-11-13 04:00:00"
+      },
+      {
+        "user_id": "U0117",
+        "signup_date": "2026-09-23",
+        "state": "Maharashtra",
+        "acquisition_channel": "Partner organisation",
+        "platform": "Android",
+        "total_events": 10,
+        "total_chatbot_interactions": 2,
+        "most_recent_activity_date": "2026-12-17 11:00:00"
+      },
+      {
+        "user_id": "U0118",
+        "signup_date": "2026-10-09",
+        "state": "Maharashtra",
+        "acquisition_channel": "Referral",
+        "platform": "Web",
+        "total_events": 11,
+        "total_chatbot_interactions": 5,
+        "most_recent_activity_date": "2026-12-25 22:00:00"
+      },
+      {
+        "user_id": "U0119",
+        "signup_date": "2026-08-09",
+        "state": "Karnataka",
+        "acquisition_channel": "Community outreach",
+        "platform": "Android",
+        "total_events": 11,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-10-31 18:25:00"
+      },
+      {
+        "user_id": "U0120",
+        "signup_date": "2026-08-26",
+        "state": "Karnataka",
+        "acquisition_channel": "Referral",
+        "platform": "Android",
+        "total_events": 4,
+        "total_chatbot_interactions": 4,
+        "most_recent_activity_date": "2026-11-10 21:57:00"
+      }
+    ]
+  },
+  "Q6": {
+    "row_count": 5,
+    "rows": [
+      {
+        "state_rank": 1,
+        "state": "Maharashtra",
+        "registered_users": 56,
+        "share_pct": 46.67
+      },
+      {
+        "state_rank": 2,
+        "state": "Andhra Pradesh",
+        "registered_users": 30,
+        "share_pct": 25.0
+      },
+      {
+        "state_rank": 3,
+        "state": "Karnataka",
+        "registered_users": 22,
+        "share_pct": 18.33
+      },
+      {
+        "state_rank": 4,
+        "state": "Haryana",
+        "registered_users": 11,
+        "share_pct": 9.17
+      },
+      {
+        "state_rank": 5,
+        "state": "Unknown",
+        "registered_users": 1,
+        "share_pct": 0.83
+      }
+    ]
+  },
+  "Q7": {
+    "row_count": 6,
+    "rows": [
+      {
+        "user_id": "U0038",
+        "signup_date": "2026-08-10",
+        "signup_month": "2026-08",
+        "next_month": "2026-09",
+        "acquisition_channel": "Referral",
+        "platform": "Android"
+      },
+      {
+        "user_id": "U0039",
+        "signup_date": "2026-08-05",
+        "signup_month": "2026-08",
+        "next_month": "2026-09",
+        "acquisition_channel": "Referral",
+        "platform": "WhatsApp"
+      },
+      {
+        "user_id": "U0075",
+        "signup_date": "2026-08-23",
+        "signup_month": "2026-08",
+        "next_month": "2026-09",
+        "acquisition_channel": "Referral",
+        "platform": "Web"
+      },
+      {
+        "user_id": "U0087",
+        "signup_date": "2026-08-16",
+        "signup_month": "2026-08",
+        "next_month": "2026-09",
+        "acquisition_channel": "Social media",
+        "platform": "Web"
+      },
+      {
+        "user_id": "U0089",
+        "signup_date": "2026-09-23",
+        "signup_month": "2026-09",
+        "next_month": "2026-10",
+        "acquisition_channel": "Referral",
+        "platform": "Web"
+      },
+      {
+        "user_id": "U0111",
+        "signup_date": "2026-09-04",
+        "signup_month": "2026-09",
+        "next_month": "2026-10",
+        "acquisition_channel": "Partner organisation",
+        "platform": "WhatsApp"
+      }
+    ]
+  },
+  "channel_retention": [
+    {
+      "acquisition_channel": "Referral",
+      "registered_users": 32,
+      "active_m0": 22,
+      "retained_m1_from_m0": 18,
+      "active_m1_any": 28,
+      "m1_retention_of_m0_pct": 81.8,
+      "m1_active_of_reg_pct": 87.5
+    },
+    {
+      "acquisition_channel": "Partner organisation",
+      "registered_users": 32,
+      "active_m0": 23,
+      "retained_m1_from_m0": 22,
+      "active_m1_any": 30,
+      "m1_retention_of_m0_pct": 95.7,
+      "m1_active_of_reg_pct": 93.8
+    },
+    {
+      "acquisition_channel": "Social media",
+      "registered_users": 30,
+      "active_m0": 18,
+      "retained_m1_from_m0": 17,
+      "active_m1_any": 28,
+      "m1_retention_of_m0_pct": 94.4,
+      "m1_active_of_reg_pct": 93.3
+    },
+    {
+      "acquisition_channel": "Community outreach",
+      "registered_users": 25,
+      "active_m0": 17,
+      "retained_m1_from_m0": 17,
+      "active_m1_any": 24,
+      "m1_retention_of_m0_pct": 100.0,
+      "m1_active_of_reg_pct": 96.0
+    },
+    {
+      "acquisition_channel": "Unknown",
+      "registered_users": 1,
+      "active_m0": 1,
+      "retained_m1_from_m0": 1,
+      "active_m1_any": 1,
+      "m1_retention_of_m0_pct": 100.0,
+      "m1_active_of_reg_pct": 100.0
+    }
+  ],
+  "topic_status": [
+    {
+      "topic": "Menstrual health",
+      "total": 85,
+      "answered": 58,
+      "escalated": 15,
+      "unanswered": 12,
+      "unresolved_pct": 31.8
+    },
+    {
+      "topic": "General health",
+      "total": 82,
+      "answered": 62,
+      "escalated": 9,
+      "unanswered": 11,
+      "unresolved_pct": 24.4
+    },
+    {
+      "topic": "Nearby services",
+      "total": 77,
+      "answered": 59,
+      "escalated": 13,
+      "unanswered": 5,
+      "unresolved_pct": 23.4
+    },
+    {
+      "topic": "Mental wellbeing",
+      "total": 74,
+      "answered": 57,
+      "escalated": 8,
+      "unanswered": 9,
+      "unresolved_pct": 23.0
+    },
+    {
+      "topic": "Reproductive health",
+      "total": 68,
+      "answered": 53,
+      "escalated": 5,
+      "unanswered": 10,
+      "unresolved_pct": 22.1
+    },
+    {
+      "topic": "Nutrition",
+      "total": 63,
+      "answered": 45,
+      "escalated": 10,
+      "unanswered": 8,
+      "unresolved_pct": 28.6
+    },
+    {
+      "topic": "Unknown",
+      "total": 1,
+      "answered": 1,
+      "escalated": 0,
+      "unanswered": 0,
+      "unresolved_pct": 0.0
+    }
+  ],
+  "funnel": {
+    "registered": 120,
+    "any_event": 120,
+    "chatbot_start_event": 90,
+    "chatbot_logged": 119,
+    "chatbot_answered": 116,
+    "return_visit_event": 73
+  }
+}
