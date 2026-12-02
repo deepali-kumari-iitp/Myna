@@ -2,7 +2,7 @@
 
 ## Task E: Executive Insight Note (1-Page Summary)
 
-**Scope:** Cleaned synthetic dataset (`120` unique users, `1,378` valid-taxonomy events, `450` chatbot interactions; `Aug 2026 – Jan 2027`).
+**Scope:** Cleaned synthetic dataset (`120` unique users, `1,378` valid-taxonomy events [`1,379` FK-valid minus `E00021 unknown_event`], `450` chatbot interactions; `Aug 2026 – Jan 2027`).
 
 ### Key Findings
 1. **Critical Chatbot Telemetry Gap (`24.2 pp` undercount in event tracking):**  
@@ -30,4 +30,4 @@
 - **What I Learned:** When I first thought about joining `users`, `events`, and `chatbot_interactions` directly, I realized a 1:N join across two child tables multiplies rows (`events × chats`) and inflates totals. Splitting them into two CTEs (`user_events` and `user_chats`) and `LEFT JOIN`ing onto `users` fixed that cleanly. Checking the official SQLite window-function and date docs also helped me write the `start of month` `+1 month` logic in `Q7`.
 - **What I Would Try Next:** On a larger dataset, I would test rolling 30-day retention windows instead of calendar months to avoid end-of-month boundary effects.
 
-*AI Disclosure: Used an AI coding assistant to structure Python/SQLite scripts and proofread documentation; all SQL queries, schema constraints, and numbers were run and verified directly against `myna_bolo.db`.*
+*AI Disclosure: Used an AI coding assistant to write the Python ETL, dashboard, and PDF scripts and draft documentation; the author defined the cleaning rules, reviewed every SQL query, and independently cross-checked all metrics against the raw CSVs.*

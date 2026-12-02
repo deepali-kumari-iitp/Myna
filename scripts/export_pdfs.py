@@ -32,7 +32,7 @@ INSIGHT_HTML = """<!DOCTYPE html>
 </head>
 <body>
   <h1>Myna Bolo — Executive Insight Note (Task E)</h1>
-  <div class="meta">Scope: Cleaned synthetic dataset (Aug 2026 – Jan 2027) · 120 unique users · 1,379 valid events · 450 chatbot interactions (1 orphan &amp; 3 duplicates excluded)</div>
+  <div class="meta">Scope: Cleaned synthetic dataset (Aug 2026 – Jan 2027) · 120 unique users · 1,378 valid-taxonomy events (1,379 FK-valid minus E00021 unknown_event) · 450 chatbot interactions</div>
 
   <div class="kpi-strip">
     <div class="kpi"><div class="v">99.2% vs 75.0%</div><div class="l">Chatbot Logs vs Start Event (24.2 pp gap)</div></div>
@@ -67,7 +67,7 @@ INSIGHT_HTML = """<!DOCTYPE html>
     <li><strong>What I Learned:</strong> Joining <code>events</code> and <code>chatbot_interactions</code> directly on <code>user_id</code> causes row multiplication (fan-out); pre-aggregating each table in CTEs keeps user totals exact. Official SQLite date/window docs also clarified why <code>NULL</code> timestamps (<code>E00031</code>) must be filtered before monthly cohort joins.</li>
     <li><strong>Next Step:</strong> Test rolling 30-day retention windows on larger production logs to avoid end-of-month boundary bias.</li>
   </ul>
-  <div style="margin-top:8px;font-size:9.5px;color:#5e6675;"><em>AI Disclosure: AI coding assistance was used to structure Python/SQLite scripts and proofread docs; all SQL queries, schema checks, and numbers were executed and verified locally by the author.</em></div>
+  <div style="margin-top:8px;font-size:9.5px;color:#5e6675;"><em>AI Disclosure: Used an AI coding assistant to write the Python ETL, dashboard, and PDF scripts and draft docs; the author defined the cleaning rules, reviewed every SQL query, and independently cross-checked all metrics against the raw CSVs.</em></div>
 </body>
 </html>
 """

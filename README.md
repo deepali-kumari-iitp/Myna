@@ -188,7 +188,7 @@ python tests/test_audit.py
 - **Future-dated synthetic timestamps (`2026-08` to `2027-01`):** Treated as a self-consistent internal timeline for full-window MAU/retention, paired with an explicit `<= 2026-12-02` sensitivity cut above.
 - **Flagged anomalies (`E00021`, `E00031`):** `E00021` (`unknown_event`) is flagged `INVALID_EVENT_NAME` and excluded from `Q2`, `Q4`, and `Q7`; `E00031` (NULL timestamp) is retained in total counts and excluded from monthly bucketing (`Q4`, `Q7`).
 - **Single-user missing dimensions (`U0008`, `U0020`, `C00013`):** Retained with explicit `'Unknown'` labels rather than silently deleting valid activity.
-- **AI Tool Disclosure (Section 6):** AI coding assistance was used to structure the Python ETL/PDF scripts, draft initial documentation, and review edge cases. Every SQL query, schema constraint, and metric in this repository was executed and verified locally against `data/myna_bolo.db` by the author.
+- **AI Tool Disclosure (Section 6):** Used an AI coding assistant to write the Python ETL, dashboard, and PDF-generation scripts and draft documentation. The author defined the cleaning/quarantine rules, reviewed every SQL query, and independently cross-checked all metrics against the raw CSVs via `tests/test_audit.py`.
 
 ---
 
