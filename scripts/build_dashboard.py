@@ -133,10 +133,13 @@ def main() -> None:
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 13px 15px;
-    box-shadow: var(--shadow);
-    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    box-shadow: var(--shadow), inset 0 1px 0 rgba(255,255,255,0.6);
+    transform-style: preserve-3d;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+    position: relative;
   }}
-  .kpi:hover {{ transform: translateY(-2px); box-shadow: var(--shadow-hover); }}
+  .kpi:hover {{ box-shadow: var(--shadow-hover); }}
+  .kpi .val {{ transform: translateZ(14px); }}
   .kpi .label {{ font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }}
   .kpi .val {{ font-size: 25px; font-weight: 700; margin: 4px 0; color: var(--ink); font-variant-numeric: tabular-nums; }}
   .kpi .def {{ font-size: 11px; color: var(--muted); }}
@@ -173,11 +176,16 @@ def main() -> None:
   .bar-track {{
     height: 16px;
     background: var(--track);
-    border-radius: 4px;
+    border-radius: 5px;
     overflow: hidden;
     display: flex;
+    box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.10);
   }}
-  .bar-fill {{ height: 100%; transition: width 0.25s ease; }}
+  .bar-fill {{
+    height: 100%;
+    transition: width 0.25s ease;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), inset 0 -2px 0 rgba(0, 0, 0, 0.15);
+  }}
   .bar-num {{ text-align: right; font-variant-numeric: tabular-nums; color: var(--slate); font-weight: 600; white-space: nowrap; }}
   .legend {{ display: flex; flex-wrap: wrap; gap: 12px; font-size: 11.5px; color: var(--muted); margin-bottom: 8px; }}
   .dot {{ display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }}
@@ -526,6 +534,19 @@ function render() {{
 
 [fCutoff, fPlatform, fState, fMonth].forEach(el => el.addEventListener('change', render));
 render();
+
+// Subtle 3D perspective tilt on KPI cards (desktop pointer)
+document.getElementById('kpiRow').addEventListener('mousemove', (ev) => {{
+  const card = ev.target.closest('.kpi');
+  if (!card) return;
+  const r = card.getBoundingClientRect();
+  const rx = ((ev.clientY - r.top) / r.height - 0.5) * -8;
+  const ry = ((ev.clientX - r.left) / r.width - 0.5) * 8;
+  card.style.transform = `perspective(700px) rotateX(${{rx.toFixed(2)}}deg) rotateY(${{ry.toFixed(2)}}deg) translateY(-2px)`;
+}});
+document.getElementById('kpiRow').addEventListener('mouseleave', () => {{
+  document.querySelectorAll('.kpi').forEach(c => c.style.transform = '');
+}}, true);
 </script>
 </body>
 </html>
